@@ -1,5 +1,75 @@
 [
     {
+        "date": "2026-12-01",
+        "ticker": "AZN_GB",
+        "nct_id": "NCT03706690",
+        "indication": "Durvalumab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03706690",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-01",
+        "ticker": "AZN_GB",
+        "nct_id": "NCT04035486",
+        "indication": "Osimertinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT04035486",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
+    },
+    {
+        "date": "2026-11-30",
+        "ticker": "TNG_FR",
+        "nct_id": "NCT02823990",
+        "indication": "TG4010",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT02823990",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
+    },
+    {
+        "date": "2026-11-30",
+        "ticker": "MRK",
+        "nct_id": "NCT03474497",
+        "indication": "Pembrolizumab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03474497",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
+    },
+    {
+        "date": "2026-11-25",
+        "ticker": "ABBV",
+        "nct_id": "NCT03539536",
+        "indication": "Telisotuzumab vedotin",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT03539536",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
+    },
+    {
         "date": "2026-11-24",
         "ticker": "PFE",
         "nct_id": "NCT03915951",
@@ -56,6 +126,20 @@
         "is_new": false
     },
     {
+        "date": "2026-11-17",
+        "ticker": "688192_CN",
+        "nct_id": "NCT03974022",
+        "indication": "Sunvozertinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03974022",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
+    },
+    {
         "date": "2026-11-16",
         "ticker": "ROG_CH",
         "nct_id": "NCT02568267",
@@ -82,6 +166,20 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-11-18",
         "is_new": false
+    },
+    {
+        "date": "2026-11-12",
+        "ticker": "MRK_DE",
+        "nct_id": "NCT02864992",
+        "indication": "Tepotinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT02864992",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-03",
+        "is_new": true
     },
     {
         "date": "2026-11-11",
@@ -1411,20 +1509,6 @@
         "source": "https://clinicaltrials.gov/study/NCT06212752",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-26",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-04",
-        "ticker": "PFE",
-        "nct_id": "NCT04579380",
-        "indication": "Tucatinib",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT04579380",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-21",
         "is_new": false
     }
 ]
