@@ -614,19 +614,5 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-11",
         "is_new": false
-    },
-    {
-        "date": "2026-08-04",
-        "ticker": "RYTM",
-        "nct_id": "NCT05093634",
-        "indication": "Obesity",
-        "drug_name": "Setmelanotide",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT05093634",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-06",
-        "is_new": false
     }
 ]
