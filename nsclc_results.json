@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-02",
+        "ticker": "ABBV",
+        "nct_id": "NCT06858813",
+        "indication": "Lenvatinib",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
+        "source": "https://clinicaltrials.gov/study/NCT06858813",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-04",
+        "is_new": true
+    },
+    {
         "date": "2026-12-01",
         "ticker": "AZN_GB",
         "nct_id": "NCT03706690",
@@ -11,7 +25,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03706690",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-01",
@@ -25,7 +39,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04035486",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-30",
@@ -39,7 +53,7 @@
         "source": "https://clinicaltrials.gov/study/NCT02823990",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-30",
@@ -53,7 +67,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03474497",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-25",
@@ -67,7 +81,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03539536",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-24",
@@ -137,6 +151,20 @@
         "source": "https://clinicaltrials.gov/study/NCT03974022",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
+        "is_new": false
+    },
+    {
+        "date": "2026-11-17",
+        "ticker": "PFE",
+        "nct_id": "NCT03052608",
+        "indication": "Lorlatinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03052608",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-04",
         "is_new": true
     },
     {
@@ -179,7 +207,7 @@
         "source": "https://clinicaltrials.gov/study/NCT02864992",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-11",
@@ -1423,90 +1451,6 @@
         "sentiment": "Neutral",
         "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
         "source": "https://clinicaltrials.gov/study/NCT04025879",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-26",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-05",
-        "ticker": "AZN_GB",
-        "nct_id": "NCT02542293",
-        "indication": "Durvalumab",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT02542293",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-06",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-05",
-        "ticker": "AZN_GB",
-        "nct_id": "NCT03706690",
-        "indication": "Durvalumab",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT03706690",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-06",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-05",
-        "ticker": "BMY",
-        "nct_id": "NCT02434081",
-        "indication": "Nivolumab",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT02434081",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-25",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-05",
-        "ticker": "AZN_GB",
-        "nct_id": "NCT03133546",
-        "indication": "Osimertinib",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT03133546",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-26",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-05",
-        "ticker": "MRK",
-        "nct_id": "NCT05722015",
-        "indication": "Pembrolizumab/Berahyaluronidase alfa Coformulation",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT05722015",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-26",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-05",
-        "ticker": "MRK",
-        "nct_id": "NCT06212752",
-        "indication": "Pembrolizumab",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT06212752",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-26",
         "is_new": false
