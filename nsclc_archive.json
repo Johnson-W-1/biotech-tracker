@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-08-07",
+        "ticker": "Evopoint Biosciences Inc.",
+        "nct_id": "NCT06792435",
+        "indication": "XNW27011",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
+        "source": "https://clinicaltrials.gov/study/NCT06792435",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-08-12",
+        "is_new": false
+    },
+    {
         "date": "2026-08-06",
         "ticker": "BMY",
         "nct_id": "NCT04025879",
