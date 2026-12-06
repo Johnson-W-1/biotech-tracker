@@ -586,19 +586,5 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-13",
         "is_new": false
-    },
-    {
-        "date": "2026-08-07",
-        "ticker": "GPCR",
-        "nct_id": "NCT06693843",
-        "indication": "Obesity",
-        "drug_name": "Aleniglipron",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT06693843",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-11",
-        "is_new": false
     }
 ]
