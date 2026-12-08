@@ -11,7 +11,7 @@
         "source": "https://clinicaltrials.gov/study/NCT06252220",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-07",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-04",
@@ -25,7 +25,7 @@
         "source": "https://clinicaltrials.gov/study/NCT06717425",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-07",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-24",
@@ -68,6 +68,20 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-11-17",
         "is_new": false
+    },
+    {
+        "date": "2026-11-13",
+        "ticker": "ZEAL, RHHBY",
+        "nct_id": "NCT06662539",
+        "indication": "Obesity",
+        "drug_name": "Petrelintide",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT06662539",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-08",
+        "is_new": true
     },
     {
         "date": "2026-11-12",
