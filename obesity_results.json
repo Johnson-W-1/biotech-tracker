@@ -1,5 +1,33 @@
 [
     {
+        "date": "2026-12-04",
+        "ticker": "MTVA",
+        "nct_id": "NCT06252220",
+        "indication": "Obesity",
+        "drug_name": "LY4086940",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT06252220",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-07",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-04",
+        "ticker": "PFE",
+        "nct_id": "NCT06717425",
+        "indication": "Obesity",
+        "drug_name": "PF-07976016",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT06717425",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-07",
+        "is_new": true
+    },
+    {
         "date": "2026-11-24",
         "ticker": "ARWR",
         "nct_id": "NCT06937203",
