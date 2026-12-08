@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-07",
+        "ticker": "AZN_GB",
+        "nct_id": "NCT04351555",
+        "indication": "Osimertinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT04351555",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-08",
+        "is_new": true
+    },
+    {
         "date": "2026-12-02",
         "ticker": "ABBV",
         "nct_id": "NCT06858813",
@@ -221,7 +235,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04656652",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-07",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-11",
@@ -249,7 +263,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04074967",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-07",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-10",
