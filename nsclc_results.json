@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-08",
+        "ticker": "CTMX",
+        "nct_id": "NCT03149549",
+        "indication": "Praluzatamab Ravtansine",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: TERMINATED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03149549",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-10",
+        "is_new": true
+    },
+    {
         "date": "2026-12-07",
         "ticker": "AZN_GB",
         "nct_id": "NCT04351555",
@@ -123,7 +137,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03003962",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-09",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-18",
@@ -1453,20 +1467,6 @@
         "source": "https://clinicaltrials.gov/study/NCT03674567",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-09-03",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-11",
-        "ticker": "ONC",
-        "nct_id": "NCT06091943",
-        "indication": "Tislelizumab",
-        "drug_name": "NSCLC",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT06091943",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-12",
         "is_new": false
     }
 ]

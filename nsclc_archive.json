@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-08-11",
+        "ticker": "ONC",
+        "nct_id": "NCT06091943",
+        "indication": "Tislelizumab",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT06091943",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-08-12",
+        "is_new": false
+    },
+    {
         "date": "2026-08-10",
         "ticker": "AZN_GB",
         "nct_id": "NCT03057106",
