@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-09",
+        "ticker": "002317.SS",
+        "nct_id": "NCT06893016",
+        "indication": "Obesity",
+        "drug_name": "RAY1225",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT06893016",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-11",
+        "is_new": true
+    },
+    {
         "date": "2026-12-08",
         "ticker": "NVO",
         "nct_id": "NCT04775082",
@@ -11,7 +25,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04775082",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-10",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-04",
@@ -68,6 +82,20 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-11-23",
         "is_new": false
+    },
+    {
+        "date": "2026-11-19",
+        "ticker": "LLY, 4519.T",
+        "nct_id": "NCT06584916",
+        "indication": "Obesity",
+        "drug_name": "Orforglipron",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT06584916",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-11",
+        "is_new": true
     },
     {
         "date": "2026-11-16",
@@ -641,20 +669,6 @@
         "source": "https://clinicaltrials.gov/study/NCT06945419",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-19",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-12",
-        "ticker": "AZN",
-        "nct_id": "NCT07220954",
-        "indication": "Obesity",
-        "drug_name": "AZD6234",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
-        "source": "https://clinicaltrials.gov/study/NCT07220954",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-13",
         "is_new": false
     }
 ]
