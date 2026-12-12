@@ -11,7 +11,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03149549",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-10",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-07",
@@ -1425,48 +1425,6 @@
         "source": "https://clinicaltrials.gov/study/NCT03906071",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-09-08",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-12",
-        "ticker": "OncoC4",
-        "nct_id": "NCT05671510",
-        "indication": "Gotistobart",
-        "drug_name": "NSCLC",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
-        "source": "https://clinicaltrials.gov/study/NCT05671510",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-13",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-12",
-        "ticker": "688578_CN",
-        "nct_id": "NCT04858958",
-        "indication": "Furmonertinib",
-        "drug_name": "NSCLC",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT04858958",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-14",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-12",
-        "ticker": "RAPT",
-        "nct_id": "NCT03674567",
-        "indication": "Tivumecirnon",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT03674567",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-03",
         "is_new": false
     }
 ]
