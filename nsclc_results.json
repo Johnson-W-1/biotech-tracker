@@ -1384,47 +1384,5 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-09-10",
         "is_new": false
-    },
-    {
-        "date": "2026-08-14",
-        "ticker": "2616_CN",
-        "nct_id": "NCT03789604",
-        "indication": "Sugemalimab",
-        "drug_name": "NSCLC",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT03789604",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-19",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-14",
-        "ticker": "AZN_GB",
-        "nct_id": "NCT04035486",
-        "indication": "Osimertinib",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT04035486",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-03",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-14",
-        "ticker": "BMY",
-        "nct_id": "NCT03906071",
-        "indication": "Sitravatinib",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT03906071",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-08",
-        "is_new": false
     }
 ]
