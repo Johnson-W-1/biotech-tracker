@@ -28,6 +28,20 @@
         "is_new": false
     },
     {
+        "date": "2026-12-07",
+        "ticker": "BMY",
+        "nct_id": "NCT05609578",
+        "indication": "Adagrasib",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT05609578",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-15",
+        "is_new": true
+    },
+    {
         "date": "2026-12-02",
         "ticker": "ABBV",
         "nct_id": "NCT06858813",
@@ -96,6 +110,20 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-03",
         "is_new": false
+    },
+    {
+        "date": "2026-11-27",
+        "ticker": "AZN_GB",
+        "nct_id": "NCT03043872",
+        "indication": "Durvalumab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03043872",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-15",
+        "is_new": true
     },
     {
         "date": "2026-11-25",
