@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-16",
+        "ticker": "NVO",
+        "nct_id": "NCT05567796",
+        "indication": "Obesity",
+        "drug_name": "CagriSema",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT05567796",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-17",
+        "is_new": true
+    },
+    {
         "date": "2026-12-09",
         "ticker": "002317.SS",
         "nct_id": "NCT06893016",
@@ -655,20 +669,6 @@
         "source": "https://clinicaltrials.gov/study/NCT05822544",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-21",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-18",
-        "ticker": "LLY",
-        "nct_id": "NCT06945419",
-        "indication": "Obesity",
-        "drug_name": "CPX101",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT06945419",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-19",
         "is_new": false
     }
 ]

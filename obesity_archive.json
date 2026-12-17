@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-08-18",
+        "ticker": "LLY",
+        "nct_id": "NCT06945419",
+        "indication": "Obesity",
+        "drug_name": "CPX101",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT06945419",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-08-19",
+        "is_new": false
+    },
+    {
         "date": "2026-08-12",
         "ticker": "AZN",
         "nct_id": "NCT07220954",
