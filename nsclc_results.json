@@ -1,5 +1,61 @@
 [
     {
+        "date": "2026-12-17",
+        "ticker": "AZN_GB",
+        "nct_id": "NCT04410796",
+        "indication": "Osimertinib",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
+        "source": "https://clinicaltrials.gov/study/NCT04410796",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-18",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-17",
+        "ticker": "AMGN",
+        "nct_id": "NCT05094336",
+        "indication": "Anvumetostat",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT05094336",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-18",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-17",
+        "ticker": "JNJ",
+        "nct_id": "NCT05388669",
+        "indication": "Lazertinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT05388669",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-18",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-11",
+        "ticker": "9926_CN",
+        "nct_id": "NCT05184712",
+        "indication": "Ivonescimab",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT05184712",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-18",
+        "is_new": true
+    },
+    {
         "date": "2026-12-08",
         "ticker": "CTMX",
         "nct_id": "NCT03149549",
@@ -1327,20 +1383,6 @@
         "source": "https://clinicaltrials.gov/study/NCT04656652",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-26",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-19",
-        "ticker": "MRK",
-        "nct_id": "NCT05226598",
-        "indication": "Pembrolizumab",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: TERMINATED. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT05226598",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-11",
         "is_new": false
     }
 ]
