@@ -11,7 +11,7 @@
         "source": "https://clinicaltrials.gov/study/NCT05567796",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-17",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-09",
@@ -655,20 +655,6 @@
         "source": "https://clinicaltrials.gov/study/NCT06621316",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-25",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-19",
-        "ticker": "ORSOBIO, INC",
-        "nct_id": "NCT05822544",
-        "indication": "Obesity",
-        "drug_name": "TLC-6740",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
-        "source": "https://clinicaltrials.gov/study/NCT05822544",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-21",
         "is_new": false
     }
 ]
