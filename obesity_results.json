@@ -614,33 +614,5 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-09-09",
         "is_new": false
-    },
-    {
-        "date": "2026-08-21",
-        "ticker": "NVO",
-        "nct_id": "NCT06719011",
-        "indication": "Obesity",
-        "drug_name": "Cagrilintide",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT06719011",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-25",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-21",
-        "ticker": "LLY",
-        "nct_id": "NCT07232732",
-        "indication": "Obesity",
-        "drug_name": "LY3549492",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT07232732",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-08-25",
-        "is_new": false
     }
 ]
