@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-18",
+        "ticker": "MRK_DE",
+        "nct_id": "NCT02864992",
+        "indication": "Tepotinib",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT02864992",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-21",
+        "is_new": true
+    },
+    {
         "date": "2026-12-17",
         "ticker": "AZN_GB",
         "nct_id": "NCT04410796",
@@ -40,6 +54,34 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-18",
         "is_new": false
+    },
+    {
+        "date": "2026-12-17",
+        "ticker": "JNJ",
+        "nct_id": "NCT04487080",
+        "indication": "Amivantamab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT04487080",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-21",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-17",
+        "ticker": "JNJ",
+        "nct_id": "NCT04988295",
+        "indication": "Amivantamab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT04988295",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-21",
+        "is_new": true
     },
     {
         "date": "2026-12-11",
