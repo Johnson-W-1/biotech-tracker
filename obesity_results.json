@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-17",
+        "ticker": "1801.HK, LLY",
+        "nct_id": "NCT07255209",
+        "indication": "Obesity",
+        "drug_name": "Mazdutide",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
+        "source": "https://clinicaltrials.gov/study/NCT07255209",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-21",
+        "is_new": true
+    },
+    {
         "date": "2026-12-16",
         "ticker": "NVO",
         "nct_id": "NCT05567796",
