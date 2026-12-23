@@ -95,7 +95,7 @@
         "source": "https://clinicaltrials.gov/study/NCT05057013",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-22",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-11",
@@ -165,7 +165,7 @@
         "source": "https://clinicaltrials.gov/study/NCT05246514",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-22",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-02",
@@ -221,7 +221,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04484142",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-22",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-11-30",
@@ -1425,20 +1425,6 @@
         "source": "https://clinicaltrials.gov/study/NCT05299125",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-08-28",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-24",
-        "ticker": "MRK",
-        "nct_id": "NCT04738487",
-        "indication": "Pembrolizumab/Vibostolimab Coformulation",
-        "drug_name": "NSCLC",
-        "status": "Actual Data Reported",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: TERMINATED. Results Data Available on CTG.",
-        "source": "https://clinicaltrials.gov/study/NCT04738487",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-17",
         "is_new": false
     }
 ]
