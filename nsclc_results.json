@@ -1,5 +1,19 @@
 [
     {
+        "date": "2026-12-23",
+        "ticker": "BMY",
+        "nct_id": "NCT03093116",
+        "indication": "Repotrectinib",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: ACTIVE_NOT_RECRUITING. ",
+        "source": "https://clinicaltrials.gov/study/NCT03093116",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-28",
+        "is_new": true
+    },
+    {
         "date": "2026-12-18",
         "ticker": "MRK_DE",
         "nct_id": "NCT02864992",
