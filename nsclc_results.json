@@ -11,7 +11,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03093116",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-28",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-18",
@@ -26,6 +26,20 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-21",
         "is_new": false
+    },
+    {
+        "date": "2026-12-18",
+        "ticker": "Linnaeus Therapeutics, Inc.",
+        "nct_id": "NCT04130516",
+        "indication": "LNS8801",
+        "drug_name": "NSCLC",
+        "status": "Trial Status Update",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. ",
+        "source": "https://clinicaltrials.gov/study/NCT04130516",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-29",
+        "is_new": true
     },
     {
         "date": "2026-12-17",
@@ -180,6 +194,62 @@
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-22",
         "is_new": false
+    },
+    {
+        "date": "2026-12-04",
+        "ticker": "AZN_GB",
+        "nct_id": "NCT03703297",
+        "indication": "Durvalumab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03703297",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-29",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-04",
+        "ticker": "GMAB_DK",
+        "nct_id": "NCT04083599",
+        "indication": "GEN1042",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT04083599",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-29",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-04",
+        "ticker": "JNJ",
+        "nct_id": "NCT04965090",
+        "indication": "Amivantamab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: COMPLETED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT04965090",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-29",
+        "is_new": true
+    },
+    {
+        "date": "2026-12-03",
+        "ticker": "NOVN_CH",
+        "nct_id": "NCT03631199",
+        "indication": "Canakinumab",
+        "drug_name": "NSCLC",
+        "status": "Actual Data Reported",
+        "sentiment": "Neutral",
+        "notes": "Official CTG Update. Status: TERMINATED. Results Data Available on CTG.",
+        "source": "https://clinicaltrials.gov/study/NCT03631199",
+        "source_type": "ClinicalTrials.gov",
+        "date_added": "2026-12-29",
+        "is_new": true
     },
     {
         "date": "2026-12-02",
