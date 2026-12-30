@@ -39,7 +39,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04130516",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-29",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-17",
@@ -207,7 +207,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03703297",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-29",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-04",
@@ -221,7 +221,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04083599",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-29",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-04",
@@ -235,7 +235,7 @@
         "source": "https://clinicaltrials.gov/study/NCT04965090",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-29",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-03",
@@ -249,7 +249,7 @@
         "source": "https://clinicaltrials.gov/study/NCT03631199",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-12-29",
-        "is_new": true
+        "is_new": false
     },
     {
         "date": "2026-12-02",
@@ -1327,34 +1327,6 @@
         "source": "https://clinicaltrials.gov/study/NCT03976323",
         "source_type": "ClinicalTrials.gov",
         "date_added": "2026-09-28",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-31",
-        "ticker": "SNSE",
-        "nct_id": "NCT05864144",
-        "indication": "Solnerstotug",
-        "drug_name": "NSCLC",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: COMPLETED. ",
-        "source": "https://clinicaltrials.gov/study/NCT05864144",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-02",
-        "is_new": false
-    },
-    {
-        "date": "2026-08-31",
-        "ticker": "AMGN",
-        "nct_id": "NCT06333678",
-        "indication": "Durvalumab",
-        "drug_name": "NSCLC",
-        "status": "Trial Status Update",
-        "sentiment": "Neutral",
-        "notes": "Official CTG Update. Status: TERMINATED. ",
-        "source": "https://clinicaltrials.gov/study/NCT06333678",
-        "source_type": "ClinicalTrials.gov",
-        "date_added": "2026-09-02",
         "is_new": false
     }
 ]
